@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="sk">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DRIP STUDIO — Módne Oblečenie</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,700;1,700&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- ========== NAVBAR ========== -->
+  <header class="navbar" id="navbar">
+    <div class="nav-inner">
+      <div class="nav-logo">
+        <span class="logo-icon">✦</span>
+        <span class="logo-text">DRIP<span>STUDIO</span></span>
+      </div>
+
+      <nav class="nav-links" id="navLinks">
+        <a href="#hero">Domov</a>
+        <a href="#products">Kolekcia</a>
+        <a href="#about">O nás</a>
+        <a href="#contact">Kontakt</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="btn-icon" id="searchToggle" title="Hľadať">
+          <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+        </button>
+        <button class="btn-icon theme-toggle" id="themeToggle" title="Prepnúť tému">
+          <svg class="icon-sun" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
+          <svg class="icon-moon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+        </button>
+        <button class="btn-cart" id="cartToggle">
+          <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 01-8 0"/></svg>
+          <span class="cart-badge" id="cartBadge">0</span>
+        </button>
+        <button class="hamburger" id="hamburger">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Search Bar -->
+    <div class="search-bar" id="searchBar">
+      <input type="text" id="searchInput" placeholder="Hľadaj produkt..." autocomplete="off" />
+      <button class="search-close" id="searchClose">✕</button>
+    </div>
+  </header>
+
+  <!-- ========== HERO ========== -->
+  <section class="hero" id="hero">
+    <div class="hero-bg">
+      <div class="blob blob-1"></div>
+      <div class="blob blob-2"></div>
+      <div class="blob blob-3"></div>
+    </div>
+    <div class="hero-content">
+      <div class="hero-badge">✦ Nová Kolekcia 2026</div>
+      <h1 class="hero-title">
+        Obliekaj sa<br />
+        <em>bez kompromisov</em>
+      </h1>
+      <p class="hero-sub">Módne kúsky pre odvážnych. Prémiová kvalita, unikátny štýl — pre teba.</p>
+      <div class="hero-cta">
+        <a href="#products" class="btn-primary">Preskúmať kolekciu</a>
+        <a href="#about" class="btn-ghost">Náš príbeh →</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat"><span>2K+</span><small>Spokojných zákazníkov</small></div>
+        <div class="stat-divider"></div>
+        <div class="stat"><span>500+</span><small>Produktov</small></div>
+        <div class="stat-divider"></div>
+        <div class="stat"><span>4.9★</span><small>Priemerné hodnotenie</small></div>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="hero-card hero-card-main">
+        <div class="hero-img-wrap">
+          <img src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?w=600&q=80" alt="Fashion" />
+        </div>
+        <div class="hero-card-label">
+          <span>Bestseller</span>
+          <strong>Urban Oversized Tee</strong>
+          <span class="price-tag">49 €</span>
+        </div>
+      </div>
+      <div class="hero-card hero-card-sm top">
+        <img src="https://images.unsplash.com/photo-1539109136881-3be0616acf4b?w=300&q=80" alt="Style" />
+        <div class="card-sm-label">Street Style</div>
+      </div>
+      <div class="hero-card hero-card-sm bottom">
+        <img src="https://images.unsplash.com/photo-1529139574466-a303027c1d8b?w=300&q=80" alt="Trend" />
+        <div class="card-sm-label">Trending Now</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== MARQUEE STRIP ========== -->
+  <div class="marquee-strip">
+    <div class="marquee-track">
+      <span>✦ Nová Kolekcia</span>
+      <span>Free shipping nad 60€</span>
+      <span>✦ Limitované edície</span>
+      <span>Vrátenie do 30 dní</span>
+      <span>✦ Prémiová Kvalita</span>
+      <span>Exkluzívne Zľavy</span>
+      <span>✦ Nová Kolekcia</span>
+      <span>Free shipping nad 60€</span>
+      <span>✦ Limitované edície</span>
+      <span>Vrátenie do 30 dní</span>
+      <span>✦ Prémiová Kvalita</span>
+      <span>Exkluzívne Zľavy</span>
+    </div>
+  </div>
+
+  <!-- ========== CATEGORIES ========== -->
+  <section class="categories">
+    <div class="container">
+      <div class="section-head">
+        <span class="section-label">Kategórie</span>
+        <h2>Nakupuj podľa štýlu</h2>
+      </div>
+      <div class="cat-grid">
+        <div class="cat-card" data-cat="all">
+          <div class="cat-emoji">🔥</div>
+          <span>Všetko</span>
+        </div>
+        <div class="cat-card" data-cat="men">
+          <div class="cat-emoji">👔</div>
+          <span>Muži</span>
+        </div>
+        <div class="cat-card" data-cat="women">
+          <div class="cat-emoji">👗</div>
+          <span>Ženy</span>
+        </div>
+        <div class="cat-card" data-cat="streetwear">
+          <div class="cat-emoji">🧢</div>
+          <span>Streetwear</span>
+        </div>
+        <div class="cat-card" data-cat="accessories">
+          <div class="cat-emoji">💍</div>
+          <span>Doplnky</span>
+        </div>
+        <div class="cat-card" data-cat="sale">
+          <div class="cat-emoji">🏷️</div>
+          <span>Výpredaj</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== PRODUCTS ========== -->
+  <section class="products-section" id="products">
+    <div class="container">
+      <div class="section-head">
+        <span class="section-label">Kolekcia</span>
+        <h2>Naše produkty</h2>
+        <div class="sort-wrap">
+          <select id="sortSelect" class="sort-select">
+            <option value="default">Zoradiť: Odporúčané</option>
+            <option value="price-asc">Cena: Najlacnejšie</option>
+            <option value="price-desc">Cena: Najdrahšie</option>
+            <option value="name">Podľa názvu</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="products-grid" id="productsGrid">
+        <!-- Filled by JS -->
+      </div>
+
+      <div class="load-more-wrap">
+        <button class="btn-load-more" id="loadMoreBtn">Načítať viac</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== PROMO BANNER ========== -->
+  <section class="promo-banner">
+    <div class="promo-inner">
+      <div class="promo-text">
+        <span class="promo-label">Limitovaná ponuka</span>
+        <h2>Letná výpredaj<br /><span>až –40%</span></h2>
+        <p>Len do konca mesiaca. Nepremeškaj to!</p>
+        <a href="#products" class="btn-primary">Zobraziť zľavy</a>
+      </div>
+      <div class="promo-imgs">
+        <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?w=500&q=80" alt="Sale" class="promo-img-1" />
+        <img src="https://images.unsplash.com/photo-1469334031218-e382a71b716b?w=400&q=80" alt="Sale" class="promo-img-2" />
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== ABOUT ========== -->
+  <section class="about" id="about">
+    <div class="container about-inner">
+      <div class="about-imgs">
+        <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=500&q=80" alt="About" class="about-img-main" />
+        <img src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?w=300&q=80" alt="About" class="about-img-sm" />
+        <div class="about-badge">
+          <span>Est.</span>
+          <strong>2019</strong>
+        </div>
+      </div>
+      <div class="about-text">
+        <span class="section-label">O nás</span>
+        <h2>Móda s dušou,<br />vytvorená pre teba</h2>
+        <p>DRIP STUDIO vznikol z vášne pre autentický štýl. Veríme, že oblečenie nie je len látka — je to výraz tvojej identity.</p>
+        <p>Každý kúsok vyrábame s dôrazom na udržateľnosť a férové podmienky. Lokálni výrobcovia, prémiové materiály.</p>
+        <div class="about-features">
+          <div class="about-feat"><span class="feat-icon">♻️</span><div><strong>Udržateľná móda</strong><small>Ekologické materiály</small></div></div>
+          <div class="about-feat"><span class="feat-icon">🤝</span><div><strong>Férová výroba</strong><small>Lokálni partneri</small></div></div>
+          <div class="about-feat"><span class="feat-icon">🚀</span><div><strong>Rýchle doručenie</strong><small>1–3 pracovné dni</small></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== NEWSLETTER ========== -->
+  <section class="newsletter">
+    <div class="container">
+      <div class="newsletter-inner">
+        <div class="nl-text">
+          <span class="section-label">Newsletter</span>
+          <h2>Buď prvý, kto vie o novinkách</h2>
+          <p>Prihlás sa a dostávaj exkluzívne zľavy a novinky priamo do schránky.</p>
+        </div>
+        <form class="nl-form" id="nlForm">
+          <input type="email" placeholder="tvoj@email.sk" required />
+          <button type="submit" class="btn-primary">Prihlásiť sa</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== CONTACT ========== -->
+  <section class="contact" id="contact">
+    <div class="container contact-inner">
+      <div class="section-head">
+        <span class="section-label">Kontakt</span>
+        <h2>Napíšte nám</h2>
+      </div>
+      <div class="contact-grid">
+        <form class="contact-form" id="contactForm">
+          <div class="form-row">
+            <div class="form-group">
+              <label>Meno</label>
+              <input type="text" placeholder="Tvoje meno" required />
+            </div>
+            <div class="form-group">
+              <label>Email</label>
+              <input type="email" placeholder="email@example.sk" required />
+            </div>
+          </div>
+          <div class="form-group">
+            <label>Správa</label>
+            <textarea rows="5" placeholder="Tvoja správa..." required></textarea>
+          </div>
+          <button type="submit" class="btn-primary">Odoslať správu</button>
+        </form>
+        <div class="contact-info">
+          <div class="contact-item">
+            <span class="ci-icon">📍</span>
+            <div><strong>Adresa</strong><span>Módna 12, Bratislava</span></div>
+          </div>
+          <div class="contact-item">
+            <span class="ci-icon">📧</span>
+            <div><strong>Email</strong><span>hello@dripstudio.sk</span></div>
+          </div>
+          <div class="contact-item">
+            <span class="ci-icon">📞</span>
+            <div><strong>Telefón</strong><span>+421 900 123 456</span></div>
+          </div>
+          <div class="contact-item">
+            <span class="ci-icon">🕐</span>
+            <div><strong>Otváracie hodiny</strong><span>Po–Pia: 9:00–18:00</span></div>
+          </div>
+          <div class="social-links">
+            <a href="#" class="social-btn">Instagram</a>
+            <a href="#" class="social-btn">TikTok</a>
+            <a href="#" class="social-btn">Facebook</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <div class="nav-logo" style="margin-bottom:1rem">
+          <span class="logo-icon">✦</span>
+          <span class="logo-text">DRIP<span>STUDIO</span></span>
+        </div>
+        <p>Módne oblečenie pre odvážnych.<br/>Tvoj štýl, tvoje pravidlá.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Nakupovanie</h4>
+        <a href="#products">Kolekcia</a>
+        <a href="#products">Novinky</a>
+        <a href="#products">Výpredaj</a>
+        <a href="#products">Darčekové poukazy</a>
+      </div>
+      <div class="footer-col">
+        <h4>Informácie</h4>
+        <a href="#">O nás</a>
+        <a href="#">Podmienky</a>
+        <a href="#">GDPR</a>
+        <a href="#">Reklamácie</a>
+      </div>
+      <div class="footer-col">
+        <h4>Podpora</h4>
+        <a href="#contact">Kontakt</a>
+        <a href="#">FAQ</a>
+        <a href="#">Doručenie</a>
+        <a href="#">Vrátenie tovaru</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 DRIP STUDIO. Všetky práva vyhradené.</span>
+      <div class="payment-icons">
+        <span>Visa</span>
+        <span>Mastercard</span>
+        <span>PayPal</span>
+        <span>ApplePay</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ========== CART SIDEBAR ========== -->
+  <div class="cart-overlay" id="cartOverlay"></div>
+  <aside class="cart-sidebar" id="cartSidebar">
+    <div class="cart-header">
+      <h3>Košík <span id="cartCount">(0)</span></h3>
+      <button class="cart-close" id="cartClose">✕</button>
+    </div>
+    <div class="cart-items" id="cartItems">
+      <div class="cart-empty" id="cartEmpty">
+        <span>🛍️</span>
+        <p>Košík je prázdny</p>
+      </div>
+    </div>
+    <div class="cart-footer" id="cartFooter" style="display:none">
+      <div class="cart-total">
+        <span>Celkom:</span>
+        <strong id="cartTotal">0 €</strong>
+      </div>
+      <button class="btn-primary w-full" id="checkoutBtn">Zaplatiť</button>
+      <button class="btn-ghost w-full" id="clearCartBtn">Vyprázdniť košík</button>
+    </div>
+  </aside>
+
+  <!-- ========== TOAST NOTIFICATION ========== -->
+  <div class="toast" id="toast"></div>
+
+  <!-- ========== PRODUCT MODAL ========== -->
+  <div class="modal-overlay" id="modalOverlay">
+    <div class="modal" id="productModal">
+      <button class="modal-close" id="modalClose">✕</button>
+      <div class="modal-inner" id="modalInner"></div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
